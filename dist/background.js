@@ -1,0 +1,1 @@
+(()=>{"use strict";chrome.runtime.onInstalled.addListener(()=>{console.log("Voluminous extension installed")}),chrome.runtime.onMessage.addListener((e,n,s)=>{})})();

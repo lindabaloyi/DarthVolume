@@ -1,0 +1,50 @@
+/* Custom styles for Voluminous popup */
+
+body {
+  font-family: sans-serif;
+}
+
+#volume-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 8px;
+  background: #e5e7eb; /* gray-200 */
+  outline: none;
+  border-radius: 4px;
+}
+
+#volume-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 20px;
+  height: 20px;
+  background: #3b82f6; /* blue-500 */
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+#volume-slider::-moz-range-thumb {
+  width: 20px;
+  height: 20px;
+  background: #3b82f6; /* blue-500 */
+  border-radius: 50%;
+  cursor: pointer;
+  border: none;
+}
+
+.dark #volume-slider {
+  background: #4b5563; /* gray-600 */
+}
+
+.dark #volume-slider::-webkit-slider-thumb {
+  background: #60a5fa; /* blue-400 */
+}
+
+.dark #volume-slider::-moz-range-thumb {
+  background: #60a5fa; /* blue-400 */
+}
+
+button.active {
+  background: #3b82f6; /* blue-500 */
+  color: white;
+}
