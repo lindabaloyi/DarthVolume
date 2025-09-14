@@ -1,4 +1,6 @@
 // popup.ts - Main popup logic for Voluminous extension
+import './tailwind.css';
+import './popup.css';
 
 interface Settings {
   darkMode: boolean;

@@ -37,8 +37,6 @@ module.exports = {
     new CopyPlugin({
       patterns: [
         { from: 'manifest.json', to: 'manifest.json' },
-        { from: 'src/popup.css', to: 'popup.css' },
-        { from: 'src/tailwind.css', to: 'tailwind.css' },
       ],
     }),
   ],

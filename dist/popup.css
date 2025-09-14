@@ -48,3 +48,9 @@ button.active {
   background: #3b82f6; /* blue-500 */
   color: white;
 }
+
+/* Initially hidden elements, controlled by JS */
+#settings-panel,
+#no-audio-msg {
+  display: none;
+}

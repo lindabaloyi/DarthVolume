@@ -4,58 +4,54 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Voluminous</title>
-  <link href="tailwind.css" rel="stylesheet">
-  <link href="popup.css" rel="stylesheet">
 </head>
-<body class="bg-gray-100 dark:bg-gray-900 text-gray-900 dark:text-gray-100">
-  <div id="popup" class="w-80 p-4">
-    <div class="flex justify-between items-center mb-4">
-      <div class="flex items-center">
-        <svg class="w-6 h-6 mr-2" fill="currentColor" viewBox="0 0 20 20"><path d="M7 3a1 1 0 00-1 1v12a1 1 0 102 0V4a1 1 0 00-1-1zM11.5 5.5A.5.5 0 0112 6v8a.5.5 0 01-1 0V6a.5.5 0 01.5-.5zM5 6a.5.5 0 01.5.5v6a.5.5 0 01-1 0V6.5A.5.5 0 015 6z"></path></svg>
-        <h1 class="text-lg font-bold">Volume Master</h1>
+<body>
+  <div id="popup" class="popup-container">
+    <div class="header">
+      <div class="header-content">
+        <h1 class="title">Darth Volumes</h1>
       </div>
-      <button id="settings-toggle" class="text-2xl">⚙️</button>
+      <button id="settings-toggle" class="settings-button">⚙️</button>
     </div>
-    <p class="text-sm text-gray-500 dark:text-gray-400 mb-4">Use the slider below to control the volume of the current tab. Switch to any tab playing audio with just one click.</p>
-    <div id="settings-panel" class="mb-4 p-4 bg-white dark:bg-gray-800 rounded" style="display:none;">
-      <div class="mb-2">
-        <label class="flex items-center">
-          <input type="checkbox" id="dark-mode" class="mr-2">
+    <p class="description">Use the slider below to control the volume of the current tab. Switch to any tab playing audio with just one click.</p>
+    <div id="settings-panel" class="settings-panel">
+      <div class="settings-option">
+        <label class="settings-label">
+          <input type="checkbox" id="dark-mode" class="settings-checkbox">
           Enable Dark Mode
         </label>
       </div>
-      <div class="mb-2">
-        <label class="flex items-center">
-          <input type="checkbox" id="invert-scroll" class="mr-2">
+      <div class="settings-option">
+        <label class="settings-label">
+          <input type="checkbox" id="invert-scroll" class="settings-checkbox">
           Invert Mouse Wheel Scroll
         </label>
       </div>
-      <div class="mb-2">
-        <label class="flex items-center">
-          <input type="checkbox" id="show-footer" class="mr-2">
+      <div class="settings-option">
+        <label class="settings-label">
+          <input type="checkbox" id="show-footer" class="settings-checkbox">
           Show Footer
         </label>
       </div>
     </div>
-    <div class="mb-4">
-      <input type="range" id="volume-slider" min="0" max="600" value="100" class="w-full">
-      <div class="flex justify-between text-xs text-gray-500 dark:text-gray-400">
+    <div class="volume-section">
+      <input type="range" id="volume-slider" min="0" max="600" value="100">
+      <div class="volume-labels">
         <span>0%</span>
-        <span id="volume-value" class="font-bold">100%</span>
+        <span id="volume-value" class="volume-value">100%</span>
         <span>600%</span>
       </div>
     </div>
-    <div class="flex space-x-2 mb-4">
-      <button id="default-btn" class="flex-1 py-2 bg-blue-500 text-white rounded">Default</button>
-      <button id="voice-boost-btn" class="flex-1 py-2 bg-gray-200 dark:bg-gray-700 rounded">Voice Boost</button>
-      <button id="bass-boost-btn" class="flex-1 py-2 bg-gray-200 dark:bg-gray-700 rounded">Bass Boost</button>
+    <div class="button-group">
+      <button id="default-btn" class="control-button default">Default</button>
+      <button id="voice-boost-btn" class="control-button secondary">Voice Boost</button>
+      <button id="bass-boost-btn" class="control-button secondary">Bass Boost</button>
     </div>
-    <p class="text-xs text-center text-gray-500 dark:text-gray-400 mb-4">Reset to 100% volume</p>
-    <div id="no-audio-msg" class="text-center text-red-500 mb-4" style="display:none;">No tabs playing audio right now</div>
-    <div id="footer" class="text-center text-sm border-t border-gray-200 dark:border-gray-700 pt-4">
-      <a href="#" id="footer-link" class="text-blue-600 dark:text-blue-400">Discover my other browser extensions</a>
+    <p class="reset-text">Reset to 100% volume</p>
+    <div id="no-audio-msg" class="no-audio-message">No tabs playing audio right now</div>
+    <div id="footer" class="footer">
+      <a href="#" id="footer-link" class="footer-link">Discover my other browser extensions</a>
     </div>
   </div>
-  <script src="popup.js"></script>
 </body>
 </html>
